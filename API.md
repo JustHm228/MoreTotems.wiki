@@ -1,8 +1,12 @@
-# API
-
-## Dependency
+# Introduction to API
 
 ...
+
+# Dependency
+
+...
+
+# Usage
 
 ## Interface ``MoreTotemsAPI``
 
