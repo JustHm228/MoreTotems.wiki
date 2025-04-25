@@ -24,9 +24,18 @@ import com.github.justhm228.moretotems.api.event.TotemProcessors;
 ### Implementing ``TotemProcessor``
 
 ```java
+import com.github.justhm228.moretotems.api.event.TotemUsageProcessor;
 import org.bukkit.event.entity.EntityResurrectEvent;
+import com.github.justhm228.moretotems.api.MoreTotemsAPI;
 
-public class MyTotemProcessor extends AbstractTotemProcessor<EntityRessurectEvent> {
+public class MyTotemProcessor extends TotemUsageProcessor {
+    public MyTotemProcessor() {
+        super();
+    }
+    @Override
+    public void accept(EntityRessurectEvent e, MoreTotemsAPI api) {
+        // Your code here . . .
+    }
 }
 ```
 
