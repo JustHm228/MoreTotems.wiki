@@ -17,10 +17,6 @@ final MoreTotemsAPI api = (MoreTotemsAPI) Bukkit.getPluginManager().getPlugin("M
 
 ## ``TotemProcessor``s
 
-```java
-import com.github.justhm228.moretotems.api.event.TotemProcessors;
-```
-
 ### Implementing ``TotemProcessor``
 
 ```java
@@ -42,7 +38,13 @@ public class MyTotemProcessor extends TotemUsageProcessor {
 ### Registration of ``TotemProcessor``s
 
 ```java
+import com.github.justhm228.moretotems.api.event.TotemProcessors;
+```
+
+```java
 final MoreTotemsAPI api = ...
 
 final TotemProcessors processors = api.getTotemProcessors();
+
+processors.hookProcessor(new MyTotemProcessor());
 ```
