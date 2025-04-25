@@ -42,9 +42,7 @@ To install the plugin on your Minecraft server, you should:
 
 ## As data pack (Experimental)
 
-### Disclaimer
-
-> #### ⚠️ Disclaimer:
+> ### ⚠️ Disclaimer:
 > 
 > I am currently developing some experimental alpha versions of this plugin,
 > which can be loaded as vanilla data packs. I recommend not to use them because
