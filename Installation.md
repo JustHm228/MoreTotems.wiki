@@ -1,6 +1,24 @@
 # Platforms
 
-...
+<a href="https://papermc.io" target="_blank">
+  <img src="https://github.com/intergrav/devins-badges/raw/refs/heads/v3/assets/cozy/supported/paper_vector.svg" height="48" alt="platform-paper" title="Built for Paper">
+</a>
+
+<a href="https://fabricmc.net" target="_blank">
+  <img src="https://github.com/intergrav/devins-badges/raw/refs/heads/v3/assets/cozy/supported/fabric_vector.svg" height="48" alt="platform-fabric" title="Supports Fabric">
+</a>
+
+<a href="https://files.minecraftforge.net" target="_blank">
+  <img src="https://github.com/intergrav/devins-badges/raw/refs/heads/v3/assets/cozy/supported/forge_vector.svg" height="48" alt="platform-forge" title="Supports Forge">
+</a>
+
+<a href="https://quiltmc.net" target="_blank">
+  <img src="https://github.com/intergrav/devins-badges/raw/refs/heads/v3/assets/cozy/supported/quilt_vector.svg" height="48" alt="platform-quilt" title="Supports Quilt">
+</a>
+
+<a href="https://neoforged.net" target="_blank">
+  <img src="https://raw.githubusercontent.com/intergrav/devins-badges/74adf3b26de1006e9ec9fcffff17322ae3962f9b/assets/cozy/supported/neoforge_vector-cozy.svg" height="48" alt="platform-neoforge" title="Supports NeoForge">
+</a>
 
 # Installation
 
